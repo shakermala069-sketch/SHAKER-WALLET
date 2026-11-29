@@ -1,0 +1,11 @@
+{
+  "name": "SHAKER WALLET",
+  "short_name": "SHAKER",
+  "description": "محفظة إدارة الأموال بالجنيه السوداني",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#101714",
+  "theme_color": "#101714",
+  "orientation": "portrait",
+  "icons": []
+}
