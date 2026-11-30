@@ -34,6 +34,49 @@ button {
 }
 </style>
 </head>
+
+
+<script>
+let balance = 0;
+
+const balanceBox = document.querySelector(".balance");
+const buttons = document.querySelectorAll("button");
+
+function updateBalance() {
+  balanceBox.textContent =
+    balance.toLocaleString("ar-EG") + " جنيه سوداني";
+}
+
+buttons[0].onclick = function () {
+  let amount = Number(prompt("أدخل المبلغ المراد إضافته:"));
+
+  if (amount > 0 && Number.isFinite(amount)) {
+    balance += amount;
+    updateBalance();
+    alert("تمت إضافة الرصيد التجريبي بنجاح");
+  } else {
+    alert("أدخل مبلغاً صحيحاً");
+  }
+};
+
+buttons[1].onclick = function () {
+  let amount = Number(prompt("أدخل المبلغ المراد إرساله:"));
+
+  if (amount > 0 && Number.isFinite(amount) && amount <= balance) {
+    balance -= amount;
+    updateBalance();
+    alert("تم تسجيل عملية الإرسال التجريبية");
+  } else {
+    alert("المبلغ غير صحيح أو الرصيد غير كافٍ");
+  }
+};
+
+buttons[2].onclick = function () {
+  alert("سيتم تجهيز سجل المعاملات في الخطوة القادمة");
+};
+
+updateBalance();
+</script>
 <body>
 <h1>SHAKER WALLET</h1>
 <p>محفظتك الرقمية السودانية</p>
