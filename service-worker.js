@@ -1,12 +1,9 @@
+
 const CACHE_NAME = "shaker-wallet-v1";
 
 const FILES = [
   "./",
-  "./index.html", window.addEventListener("load", () => {
-    navigator.serviceWorker.register("./service-worker.js");
-  });
-}
-</script>
+  "./index.html",
   "./manifest.json"
 ];
 
